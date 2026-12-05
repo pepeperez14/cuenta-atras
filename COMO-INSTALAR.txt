@@ -1,0 +1,20 @@
+CUENTA ATRÁS · Matemáticas 2.º ESO · examen del jueves 10 de diciembre
+(potencias, operaciones combinadas, polinomios e identidades notables)
+No hace falta cuenta de Claude en el iPad; solo Internet la primera vez.
+
+1. Crea el repositorio en github.com/new con el nombre: cuenta-atras  (público, con README).
+2. Abre github.com/pepeperez14/cuenta-atras/upload/main y arrastra los archivos SUELTOS
+   de esta carpeta (no el ZIP): index.html, sw.js, manifest.webmanifest, icon-192.png,
+   icon-512.png, icon-512-maskable.png, apple-touch-icon.png. Pulsa «Commit changes».
+3. Settings → Pages → Deploy from a branch → main → / (root) → Save. Espera al tic verde en Actions.
+4. En el iPad: Safari → https://pepeperez14.github.io/cuenta-atras/ → Compartir →
+   «Añadir a pantalla de inicio». Abrir SIEMPRE desde ese icono.
+
+Cómo funciona
+- El plan va por días (sábado 5 → miércoles 9), el mismo de la primera página de la hoja de
+  ejercicios. Cada día: una lista corta de tareas, la tarea de ahora resaltada y un botón grande.
+- Cada ejercicio tiene el enunciado escrito arriba de la pizarra. «Ver solución» se activa cuando
+  ha escrito algo; enseña el desarrollo completo. Corrige en rojo y marca «bien» o «con fallos».
+- Los marcados con fallos se repiten el miércoles («Repaso de fallos»), con la pizarra en blanco.
+- «Revisar (familia)»: lo que ha marcado y sus pizarras, para comprobar que es verdad.
+- Copia de seguridad: al terminar cada día. En el iPad, «Guardar en Archivos».
